@@ -25,7 +25,7 @@ Currently low poly material must be created by hand. They must contain all the I
 
 ![Example low-poly material](https://measurewall.com/nextcloud/s/PFYmHAzQS2dfkT6/download)
 
-> **Note:** This material setup uses AORM masks packing and +X -Y +Z tangent space normal map. Therefore it has normal map conversion with green channel flipped to display properly in blender.
+> **Note:** This example material setup uses AORM masks packing and +X -Y +Z tangent space normal map. Therefore it has normal map conversion with green channel flipped to display properly in blender.
 
 ## Baking group setup
 Baking groups are created to remember selection and active object for "Selected to active" baking mode. Those also store some useful settings like Cage object, Cage extrusion and Image output.
