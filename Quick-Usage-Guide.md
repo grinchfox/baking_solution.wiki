@@ -68,5 +68,7 @@ This mode outputs Ambient Occlusion, Roughness and Metallic through Emission. Ch
 ![Preview Normal Mode](https://measurewall.com/nextcloud/s/2rgop6dyn6a5w72/download)
 
 This mode outputs normals through Emission.
+
 > **Note:** Actual normal map will be baked using Normal baking mode, everything displayed in viewport is only a preview and will not be used in normal map baking.
+
 Tangent mode and directions can be changed here. Also it can preview normals in low range (0..1) instead of actual range (-1..1).
