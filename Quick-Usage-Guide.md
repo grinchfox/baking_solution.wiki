@@ -8,7 +8,6 @@ Download zip and install using blender addons settings or clone it into your add
 * Click **Update Solution Node** to initially generate BakingSolution node.
 
 ![Update Solution Node UI](https://measurewall.com/nextcloud/s/MrCaBBWeA5BsCMa/download)
-> **BUG:** Pressing this button results in an error, however changing baking solution mode will generate this node anyway.
 
 From now you will have **BakingSolution** node group available in Shader Node Graph. Node will also be updated every time its settings or mode changed.
 
