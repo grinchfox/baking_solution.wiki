@@ -35,8 +35,10 @@ Baking groups are created to remember selection and active object for "Selected 
 You may quickly create new group from selected objects by pressing "Create from Selected and Active". Active object will be set as target object for baking, all other selected objects will be added as sources.
 
 Pressing "Bake selected" will start baking of currently active group in currently active mode.
-> **Note:** All objects of the group must be visible as addon currently doesn't supports toggling visible for objects and collections.
-> **Node:** For right textures to be selected these must be added as Texture Image node in target object's material.
+
+> **Note:** All objects of the group must be visible before baking as addon currently doesn't supports toggling visible for objects and collections.
+
+> **Note:** For right textures to be selected these must be added as Texture Image node in target object's material and set in mode settings.
 
 ## BakingSolution Node modes
 
