@@ -29,3 +29,21 @@ Currently low poly material must be created by hand. They must contain all the I
 
 ## Baking group setup
 Baking groups are created to remember selection and active object for "Selected to active" baking mode. Those also store some useful settings like Cage object, Cage extrusion and Image output.
+
+![Baking Groups](https://measurewall.com/nextcloud/s/rRoacTXj6XsRedo/download)
+
+You may quickly create new group from selected objects by pressing "Create from Selected and Active". Active object will be set as target object for baking, all other selected objects will be added as sources.
+
+## BakingSolution Node modes
+
+### Masks
+![BakingSolution Node Masks](https://measurewall.com/nextcloud/s/3ng9mmTSF2pYKHg/download)
+
+This mode outputs Ambient Occlusion, Roughness and Metallic through Emission. Channels can be set according to yours texturing pipeline preferences.
+
+### Normal
+![BakingSolution Node Normal](https://measurewall.com/nextcloud/s/tdssGiRxasrB2Xg/download)
+
+This mode outputs normals through Emission.
+> **Note:** Actual normal map will be baked using Normal baking mode, everything displayed in viewport is only a preview and will not be used in normal map baking.
+Tangent mode and directions can be changed here. Also it can preview normals in low range (0..1) instead of actual range (-1..1).
