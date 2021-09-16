@@ -7,11 +7,11 @@ Download zip and install using blender addons settings or clone it into your add
 * Navigate to **Render** settings panel and unfold **Baking Solution** properties.
 * Click **Update Solution Node** to initially generate BakingSolution node.
 
-![Update Solution Node UI](https://measurewall.com/nextcloud/s/MrCaBBWeA5BsCMa/download)
+![Update Solution Node UI](https://cloud.measurewall.com/s/MrCaBBWeA5BsCMa/download)
 
 From now you will have **BakingSolution** node group available in Shader Node Graph. Node will also be updated every time its settings or mode changed.
 
-![BakingSolution Node Group](https://measurewall.com/nextcloud/s/pH8bEknjqWY34xy/download)
+![BakingSolution Node Group](https://cloud.measurewall.com/s/pH8bEknjqWY34xy/download)
 
 You may use multiple reference materials mix multiple BakingSolution nodes in a single material. Mixing may result in slower baking progress.
 
@@ -22,14 +22,14 @@ This node can be used to quickly switch between different baking modes in multip
 ## Target material setup (Low-Poly)
 Currently low poly material must be created by hand. They must contain all the Image Texture nodes for output textures.
 
-![Example low-poly material](https://measurewall.com/nextcloud/s/PFYmHAzQS2dfkT6/download)
+![Example low-poly material](https://cloud.measurewall.com/s/PFYmHAzQS2dfkT6/download)
 
 > **Note:** This example material setup uses AORM masks packing and +X -Y +Z tangent space normal map. Therefore it has normal map conversion with green channel flipped to display properly in blender.
 
 ## Baking group setup
 Baking groups are created to remember selection and active object for "Selected to active" baking mode. Those also store some useful settings like Cage object, Cage extrusion and Image output.
 
-![Baking Groups](https://measurewall.com/nextcloud/s/rRoacTXj6XsRedo/download)
+![Baking Groups](https://cloud.measurewall.com/s/rRoacTXj6XsRedo/download)
 
 You may quickly create new group from selected objects by pressing "Create from Selected and Active". Active object will be set as target object for baking, all other selected objects will be added as sources.
 
@@ -45,26 +45,26 @@ Each mode settings save per selected group. When no group selected, global setti
 You can also assign texture to bake for each mode of selected group.
 
 ### Combined
-![BakingSolution Mode Combined](https://measurewall.com/nextcloud/s/6jS4dTLMHZgrcaz/download)
-![Preview Combined Mode](https://measurewall.com/nextcloud/s/gb45Gs6DEoZZfxY/download)
+![BakingSolution Mode Combined](https://cloud.measurewall.com/s/6jS4dTLMHZgrcaz/download)
+![Preview Combined Mode](https://cloud.measurewall.com/s/gb45Gs6DEoZZfxY/download)
 
 This mode is intended to be used as hi-poly material preview in LookDev or Rendered viewport modes. It also can be baked but currently combined mode settings are unavailable in baking groups.
 
 ### Diffuse
-![BakingSolution Mode Diffuse](https://measurewall.com/nextcloud/s/QaN7tX4fJB6KPaG/download)
-![Preview Diffuse Mode](https://measurewall.com/nextcloud/s/itZjmDfGcob7JGs/download)
+![BakingSolution Mode Diffuse](https://cloud.measurewall.com/s/QaN7tX4fJB6KPaG/download)
+![Preview Diffuse Mode](https://cloud.measurewall.com/s/itZjmDfGcob7JGs/download)
 
 This mode outputs Diffuse through Emission. Unlike baking with blender's Diffuse mode, fully metallic surfaces will keep their diffuse color right instead of going black.
 
 ### Masks
-![BakingSolution Mode Masks](https://measurewall.com/nextcloud/s/3ng9mmTSF2pYKHg/download)
-![Preview Masks Mode](https://measurewall.com/nextcloud/s/wEa8xENEYwbrPyX/download)
+![BakingSolution Mode Masks](https://cloud.measurewall.com/s/3ng9mmTSF2pYKHg/download)
+![Preview Masks Mode](https://cloud.measurewall.com/s/wEa8xENEYwbrPyX/download)
 
 This mode outputs Ambient Occlusion, Roughness and Metallic through Emission. Channels can be set according to yours texturing pipeline preferences.
 
 ### Normal
-![BakingSolution Mode Normal](https://measurewall.com/nextcloud/s/tdssGiRxasrB2Xg/download)
-![Preview Normal Mode](https://measurewall.com/nextcloud/s/2rgop6dyn6a5w72/download)
+![BakingSolution Mode Normal](https://cloud.measurewall.com/s/tdssGiRxasrB2Xg/download)
+![Preview Normal Mode](https://cloud.measurewall.com/s/2rgop6dyn6a5w72/download)
 
 This mode outputs normals through Emission.
 
